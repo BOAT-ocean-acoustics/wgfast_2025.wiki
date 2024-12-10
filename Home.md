@@ -29,6 +29,8 @@ Notable GitHub alternatives include (BitBucket)[https://bitbucket.org/], [Gitea]
 
 ## Using Git and Github
 ### Git command line  
+Install Git for (Mac)[https://git-scm.com/download/mac], (Linux)[https://git-scm.com/download/linux], (Windows)[https://git-scm.com/download/win]  
+
 ### Github desktop
 The easiest way to use Github is to interact with repositories through a Desktop Client. The most commonly used Github client, is the official Github Dektop:  
 The latest veriosn of Github Desktop for Mac and Windows can be downloaded [here](https://desktop.github.com/download/)[https://github.com/apps/desktop]   
@@ -37,6 +39,16 @@ Popular client alternatives to Github Desktop include:
 - [SmartGit](https://www.syntevo.com/smartgit/) (Win/Mac/Linux) 
 - [GitKraken](https://www.gitkraken.com/) (Win/Mac)
 - [Tower](https://www.git-tower.com/) (Win/Mac)  
+
+### Basic Git
+- Fetch  
+- Pull  
+- Push  
+- Commit  
+
+### Install latest package version  
+`pip install .`  
+
 
 # Python  
 ## *conda*
